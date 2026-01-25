@@ -1684,8 +1684,6 @@ static void concatFuncCore(
   for(i=0; i<argc; i++){
     k = sqlite3_value_bytes(argv[i]);
     if( k>0 ){
-    // if( sqlite3_value_type(argv[i])!=SQLITE_NULL ){
-    //   int k = sqlite3_value_bytes(argv[i]);
       const char *v = (const char*)sqlite3_value_text(argv[i]);
       if( v!=0 ){
         if( bNotNull && nSep>0 ){
