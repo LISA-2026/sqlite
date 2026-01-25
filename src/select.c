@@ -7445,10 +7445,7 @@ static SQLITE_NOINLINE void existsToJoin(
   Expr *pWhere    /* part of the WHERE clause currently being examined */
 ){
   if( pWhere 
-  // if( pParse->nErr==0
-  //  && pWhere!=0
    && !ExprHasProperty(pWhere, EP_OuterON|EP_InnerON) 
-  // && ALWAYS(p->pSrc!=0)
    && p->pSrc->nSrc<BMS
    && pParse->db->mallocFailed==0 
   ){
